@@ -35,6 +35,7 @@ def simulate(
     controller: str | None = None,
     n_runs: int = 1,
     gui: bool | None = True,
+    vis: bool | None = False,
 ) -> list[float]:
     """Evaluate the drone controller over multiple episodes.
 
@@ -105,9 +106,11 @@ def simulate(
 
             # Draw both the planned path and the flown path every frame
             if config.sim.gui:
+                if vis:
 
-                draw_tube_dynamic(env, controller.tunnel_cache,
-                                        n_circle=12, thickness=2.0)
+
+                    draw_tube_dynamic(env, controller.tunnel_cache,
+                                            n_circle=12, thickness=2.0)
 
 
                 # planned path: grün, Stärke 2

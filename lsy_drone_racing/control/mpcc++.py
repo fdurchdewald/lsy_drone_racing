@@ -23,9 +23,9 @@ if TYPE_CHECKING:
     from numpy.typing import NDArray
 
 MPCC_CFG = dict(
-    QC=400,
-    QL=60,
-    MU=0.05,
+    QC=1,
+    QL=0,
+    MU=0,
     DVTHETA_MAX=2.0,
     N=15,
     T_HORIZON=1.5,
