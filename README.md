@@ -2,7 +2,7 @@
 
 This repository documents our contribution to the LSY Drone Racing Challenge. We selected an MPCC++ approach to solve the challenge: MPCC++ is a model-predictive contouring controller that balances lap time and safety by optimizing a rectangular safety tunnel around the reference path and enforcing it as a soft constraint.
 
-The evaluation in [Evaluation.pdf](Evaluation.pdf) reports an 82.2% success rate with a mean lap time of 5.75 s in simulation and a best recorded hardware lap of 5.48 s. Demo videos are available in [evaluation/demos](evaluation/demos), and the implementation is located in [lsy_drone_racing/control/mpccpp.py](lsy_drone_racing/control/mpccpp.py).
+We report an 82.2% success rate with a mean lap time of 5.75 s in simulation and a best recorded hardware lap of 5.48 s (see [Evaluation.pdf](Evaluation.pdf) for details). Demo videos are available in [evaluation/demos](evaluation/demos), and the implementation is located in [lsy_drone_racing/control/mpccpp.py](lsy_drone_racing/control/mpccpp.py).
 
 # Autonomous Drone Racing Project Course
 <p align="center">
